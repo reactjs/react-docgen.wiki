@@ -27,11 +27,16 @@ If you want your projects or a project you know of on this list, or think one of
 - [react-docgen-ui](https://www.npmjs.com/package/react-docgen-ui)
 - [gulp-react-docs](https://www.npmjs.com/package/gulp-react-docs)
 
-## Static site generators
+## Site generators
 
 - [react-styleguide-generator](https://www.npmjs.com/package/react-styleguide-generator)
 - [rsg-alt](https://www.npmjs.com/package/rsg-alt)
 - [react-es6-template](https://github.com/episodeyang/react-es6-template)
+- [react-styleguidist](https://www.npmjs.com/package/react-styleguidist)
+
+## Others
+
+- [carte-blanche-react-plugin](https://www.npmjs.com/package/carte-blanche-react-plugin)
 
 [exmaple_markdown_converter]: https://github.com/reactjs/react-docgen/blob/master/example/generateMarkdown.js
 [docutils_react_docgen]: https://pypi.python.org/pypi/docutils_react_docgen
