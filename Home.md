@@ -7,6 +7,7 @@ If you want your projects or a project you know of on this list, or think one of
 ### Markdown
 
 - [Example Markdown converter][exmaple_markdown_converter] (JavaScript)
+- [react-docgen-markdown-renderer](https://www.npmjs.com/package/react-docgen-markdown-renderer)
 
 ### reStrcuturedText
 
