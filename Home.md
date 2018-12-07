@@ -1,6 +1,11 @@
 `react-docgen` produces JSON so that consumers can produce the markup they desire. This page is a list of tools which use or can be used with `react-docgen` to output to different kinds of markup.
 
-If you want your projects or a project you know of on this list, or think one of these projects should be removed, [feel free to edit this page](_edit).
+If you want your projects or a project you know of on this list, or think one of these projects should be removed, feel free to edit this page.
+
+## 3rd-party Handlers
+
+- [Evaluate variables from external files](https://github.com/siddharthkp/react-docgen-external-proptypes-handler)
+- [handler for processing imported variables](https://github.com/benjroy/react-docgen-imported-proptype-handler)
 
 ## Markup Generators
 
