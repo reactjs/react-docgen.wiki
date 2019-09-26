@@ -39,6 +39,7 @@ If you want your projects or a project you know of on this list, or think one of
 - [rsg-alt](https://www.npmjs.com/package/rsg-alt)
 - [react-es6-template](https://github.com/episodeyang/react-es6-template)
 - [react-styleguidist](https://www.npmjs.com/package/react-styleguidist)
+- [storybook](https://github.com/storybookjs/storybook)
 
 ## Others
 
